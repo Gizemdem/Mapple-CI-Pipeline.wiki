@@ -1,5 +1,3 @@
-Welcome to the Mapple-CI-Pipeline wiki!
-
 This guide is about how to create your own automatic testing using Speckle Automate and Maple.
 
 First, on your Speckle project, go to the Automate tab and select **new automation**
